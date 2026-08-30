@@ -43,6 +43,14 @@ tags: [赛鸽病原体, 病原体百科, 病毒检测, 赛鸽, 防疫]
 - 服务入口：[病原检测服务](https://sanshibio.com/virus-detection/) · [检测服务](https://sanshibio.com/services/)
 - 咨询联系：微信 15612372623 / 邮箱 martin@senobiocorp.com / WhatsApp +86 13323237275
 
+**专题防控**：
+
+- [混合感染](mixed-infection.md)——多重病原同时/继发感染
+- [幼鸽常见病](squab-diseases.md)——幼鸽高发病与防控
+- [种鸽繁殖期健康](breeding-health.md)——繁殖期健康管理与病原净化
+- [症状快速鉴别](symptom-guide.md)——症状→病原快速对照
+- [公棚防疫](loft-epidemic.md)——公棚高密度防疫体系
+
 ## 核心要点
 
 1. 本百科覆盖 11 种常见病原——六大类别：病毒、细菌、衣原体、支原体、原虫、真菌。

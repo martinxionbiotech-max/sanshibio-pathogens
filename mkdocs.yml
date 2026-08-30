@@ -45,6 +45,12 @@ nav:
       - 抗体滴度检测: antibody-titer.md
       - 疫苗与免疫: vaccination-immunity.md
       - 鸽舍生物安全: biosecurity.md
+  - 专题防控:
+      - 混合感染: mixed-infection.md
+      - 幼鸽常见病: squab-diseases.md
+      - 种鸽繁殖期健康: breeding-health.md
+      - 症状快速鉴别: symptom-guide.md
+      - 公棚防疫: loft-epidemic.md
 
 markdown_extensions:
   - admonition

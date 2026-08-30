@@ -4,19 +4,26 @@
 - [赛鸽病原体百科：11种常见病原分类总览与检测指南](https://pathogens.sanshibio.com/): 知识库首页与导航。
 
 ## 病原体百科
-- [赛鸽新城疫：病毒结构、症状分型与科学防控](https://pathogens.sanshibio.com/newcastle-disease/): 新城疫是赛鸽头号烈性传染病。本文深度解析新城疫病毒（NDV）的病毒结构与毒力分子机制、传播途径、症状分型、诊断方法对比，。
-- [赛鸽禽流感：风险认知、病毒机制与筛查方法](https://pathogens.sanshibio.com/avian-influenza/): 深度解析赛鸽感染禽流感病毒的风险与隐性携带机制，详解A型流感病毒的8段基因组结构与亚型分型原理，对比荧光定量PCR与血清。
-- [鸽圆环病毒：免疫抑制机制与继发感染防控](https://pathogens.sanshibio.com/pigeon-circovirus/): 深度解析鸽圆环病毒（PiCV）的环状单链DNA结构、免疫抑制致病机制与继发感染风险，详解幼鸽病症状、诊断方法与防控实操，。
-- [鸽疱疹病毒：潜伏感染机制与赛季复发防控](https://pathogens.sanshibio.com/pigeon-herpesvirus/): 深度解析鸽疱疹病毒（PHV）的双链DNA结构与潜伏感染机制，详解上呼吸道感染症状、复发诱因、诊断方法与防控实操，说明荧光。
-- [鸽腺病毒：青年鸽病机制与肝肠病变防控](https://pathogens.sanshibio.com/pigeon-adenovirus/): 深度解析鸽腺病毒（PiAdV）的双链DNA结构与肝肠嗜性机制，详解青年鸽病（YPDS）的呕吐腹泻症状、血清型分类、诊断方。
-- [鸽痘病毒：赛鸽鸽痘的病原、症状与防控全解](https://pathogens.sanshibio.com/pigeon-pox/): 深入解析赛鸽鸽痘病毒（Pigeon Pox Virus）的病原学特征、分子机制与传播途径，系统梳理皮肤型与黏膜型两大症状。
-- [鹦鹉热衣原体：赛鸽人畜共患病原的识别与防控](https://pathogens.sanshibio.com/chlamydia-psittaci/): 深入解析赛鸽鹦鹉热衣原体（Chlamydia psittaci）的病原学与双相发育周期、气溶胶传播途径及对鸽与人的双重危。
-- [赛鸽沙门氏菌（副伤寒）：识别、诊断与防控全解](https://pathogens.sanshibio.com/salmonella/): 深入解析赛鸽沙门氏菌（Salmonella）副伤寒的病原血清型、粪口与经蛋垂直传播途径，系统梳理关节型、肠炎型、神经型等。
-- [赛鸽支原体（慢呼）：隐匿呼吸道感染的检测与净化](https://pathogens.sanshibio.com/mycoplasma/): 深入解析赛鸽支原体（Mycoplasma）慢呼的病原学特性与无细胞壁耐药机制、隐匿传播与垂直传播途径，系统梳理其典型症状。
-- [鸽毛滴虫：赛鸽「口黄」的病原、传播与防控全解](https://pathogens.sanshibio.com/trichomonas/): 深入解析鸽毛滴虫（Trichomonas gallinae）的形态结构与无包囊特性、经鸽乳的垂直传播途径，系统梳理口黄与。
-- [白色念珠菌（鸽念珠菌）：症状、致病机制与科学防控](https://pathogens.sanshibio.com/candida/): 深入解析赛鸽白色念珠菌感染的致病机制、典型症状、传播途径与防治要点，重点说明念珠菌与抗生素滥用的关系及荧光定量PCR检测。
+- [赛鸽新城疫：病毒结构、症状分型与科学防控](https://pathogens.sanshibio.com/newcastle-disease/): 新城疫是赛鸽头号烈性传染病。本文深度解析新城疫病毒（NDV）的病毒结构与毒力分子机制、传播途径、症状分型、诊断。
+- [赛鸽禽流感：风险认知、病毒机制与筛查方法](https://pathogens.sanshibio.com/avian-influenza/): 深度解析赛鸽感染禽流感病毒的风险与隐性携带机制，详解A型流感病毒的8段基因组结构与亚型分型原理，对比荧光定量P。
+- [鸽圆环病毒：免疫抑制机制与继发感染防控](https://pathogens.sanshibio.com/pigeon-circovirus/): 深度解析鸽圆环病毒（PiCV）的环状单链DNA结构、免疫抑制致病机制与继发感染风险，详解幼鸽病症状、诊断方法与。
+- [鸽疱疹病毒：潜伏感染机制与赛季复发防控](https://pathogens.sanshibio.com/pigeon-herpesvirus/): 深度解析鸽疱疹病毒（PHV）的双链DNA结构与潜伏感染机制，详解上呼吸道感染症状、复发诱因、诊断方法与防控实操。
+- [鸽腺病毒：青年鸽病机制与肝肠病变防控](https://pathogens.sanshibio.com/pigeon-adenovirus/): 深度解析鸽腺病毒（PiAdV）的双链DNA结构与肝肠嗜性机制，详解青年鸽病（YPDS）的呕吐腹泻症状、血清型分。
+- [鸽痘病毒：赛鸽鸽痘的病原、症状与防控全解](https://pathogens.sanshibio.com/pigeon-pox/): 深入解析赛鸽鸽痘病毒（Pigeon Pox Virus）的病原学特征、分子机制与传播途径，系统梳理皮肤型与黏膜。
+- [鹦鹉热衣原体：赛鸽人畜共患病原的识别与防控](https://pathogens.sanshibio.com/chlamydia-psittaci/): 深入解析赛鸽鹦鹉热衣原体（Chlamydia psittaci）的病原学与双相发育周期、气溶胶传播途径及对鸽与。
+- [赛鸽沙门氏菌（副伤寒）：识别、诊断与防控全解](https://pathogens.sanshibio.com/salmonella/): 深入解析赛鸽沙门氏菌（Salmonella）副伤寒的病原血清型、粪口与经蛋垂直传播途径，系统梳理关节型、肠炎型。
+- [赛鸽支原体（慢呼）：隐匿呼吸道感染的检测与净化](https://pathogens.sanshibio.com/mycoplasma/): 深入解析赛鸽支原体（Mycoplasma）慢呼的病原学特性与无细胞壁耐药机制、隐匿传播与垂直传播途径，系统梳理。
+- [鸽毛滴虫：赛鸽「口黄」的病原、传播与防控全解](https://pathogens.sanshibio.com/trichomonas/): 深入解析鸽毛滴虫（Trichomonas gallinae）的形态结构与无包囊特性、经鸽乳的垂直传播途径，系统。
+- [白色念珠菌（鸽念珠菌）：症状、致病机制与科学防控](https://pathogens.sanshibio.com/candida/): 深入解析赛鸽白色念珠菌感染的致病机制、典型症状、传播途径与防治要点，重点说明念珠菌与抗生素滥用的关系及荧光定量。
 
 ## 检测与免疫
-- [赛鸽抗体滴度检测：原理、方法解读与达标标准](https://pathogens.sanshibio.com/antibody-titer/): 详解赛鸽抗体滴度检测原理与方法，说明如何通过血凝抑制试验与ELISA评估疫苗免疫效果、判断补免时机，附抗体滴度达标参考与。
-- [赛鸽疫苗与免疫：疫苗种类、免疫程序与野毒鉴别](https://pathogens.sanshibio.com/vaccination-immunity/): 全面解析赛鸽疫苗免疫原理与常见疫苗种类，详解幼鸽与种鸽免疫程序、母源抗体干扰与免疫失败原因，说明如何通过抗体检测区分疫苗。
-- [鸽舍生物安全与防控体系：隔离、消毒、引种检疫全指南](https://pathogens.sanshibio.com/biosecurity/): 系统解析赛鸽鸽舍生物安全体系的构建方法，涵盖分区隔离、消毒剂选择与操作规范、引种检疫流程与健康监测体系，帮助鸽友建立科学。
+- [赛鸽抗体滴度检测：原理、方法解读与达标标准](https://pathogens.sanshibio.com/antibody-titer/): 详解赛鸽抗体滴度检测原理与方法，说明如何通过血凝抑制试验与ELISA评估疫苗免疫效果、判断补免时机，附抗体滴度。
+- [赛鸽疫苗与免疫：疫苗种类、免疫程序与野毒鉴别](https://pathogens.sanshibio.com/vaccination-immunity/): 全面解析赛鸽疫苗免疫原理与常见疫苗种类，详解幼鸽与种鸽免疫程序、母源抗体干扰与免疫失败原因，说明如何通过抗体检。
+- [鸽舍生物安全与防控体系：隔离、消毒、引种检疫全指南](https://pathogens.sanshibio.com/biosecurity/): 系统解析赛鸽鸽舍生物安全体系的构建方法，涵盖分区隔离、消毒剂选择与操作规范、引种检疫流程与健康监测体系，帮助鸽。
+
+## 专题防控
+- [赛鸽混合感染：常见组合、危害机制与多重PCR鉴别诊断](https://pathogens.sanshibio.com/mixed-infection/): 深度解析赛鸽混合感染的定义、常见病原组合（圆环+新城疫、毛滴虫+念珠菌、支原体+沙门氏菌）与免疫抑制继发机制，。
+- [幼鸽常见病与防控：免疫特点、高发病原与早期检测](https://pathogens.sanshibio.com/squab-diseases/): 系统解析幼鸽免疫系统发育特点与易感机制，详解毛滴虫、念珠菌、圆环病毒、沙门氏菌、腺病毒五大幼鸽常见病的症状与危。
+- [种鸽繁殖期健康管理：病原筛查、垂直传播阻断与幼鸽保障](https://pathogens.sanshibio.com/breeding-health/): 系统解析种鸽繁殖期生理特点与健康风险，详解繁殖前病原筛查与净化、垂直传播阻断、产蛋孵化期管理及幼鸽健康保障，说。
+- [鸽病症状快速鉴别：分系统症状对照表与检测确认流程](https://pathogens.sanshibio.com/symptom-guide/): 提供赛鸽呼吸道、消化道、神经、关节、皮肤等分系统症状与可能病原的对照大表，详解症状鉴别的局限性与鉴别诊断方法，。
+- [公棚防疫管理：高密度养殖风险、防疫体系与疫情应急预案](https://pathogens.sanshibio.com/loft-epidemic/): 系统解析赛鸽公棚高密度养殖的疫病风险，详解隔离、消毒、监测三大防疫体系、引鸽检疫流程与疫情应急预案，说明公棚防。
