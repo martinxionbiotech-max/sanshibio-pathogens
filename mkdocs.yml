@@ -1,5 +1,5 @@
 site_name: 赛鸽病原体百科
-site_url: https://pathogens.sanshibio.com/
+site_url: https://pathogens.sanshibio.net/
 site_description: 赛鸽常见病原体百科：新城疫、禽流感、圆环病毒等 11 种病原的症状、传播、防控与分子检测。
 site_author: 河北三狮生物科技有限公司
 copyright: © 2026 河北三狮生物科技有限公司 · 冀ICP备20004219号-1
@@ -65,5 +65,5 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/weixin
-      link: "https://sanshibio.com/"
+      link: "https://sanshibio.net/"
       name: 主站

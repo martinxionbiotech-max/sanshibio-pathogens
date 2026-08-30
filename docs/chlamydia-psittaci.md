@@ -54,7 +54,7 @@ tags: [鹦鹉热, 鹦鹉热衣原体, 人畜共患, 衣原体, 赛鸽]
 | 血清学（CF/MIF） | 检测抗体 | 需双份血清，早期敏感性低 |
 | 荧光定量 PCR | 检测特异核酸片段 | 快速、灵敏、特异，可定量 |
 
-三狮生物的[赛鸽病原检测](https://sanshibio.com/virus-detection/)采用荧光定量 PCR，可直接从咽拭子、泄殖腔拭子中检出衣原体核酸，数小时内出具结果，并可结合[支原体](mycoplasma.md)、[新城疫病毒](newcastle-disease.md)等联检，快速锁定病因。
+三狮生物的[赛鸽病原检测](https://sanshibio.net/virus-detection/)采用荧光定量 PCR，可直接从咽拭子、泄殖腔拭子中检出衣原体核酸，数小时内出具结果，并可结合[支原体](mycoplasma.md)、[新城疫病毒](newcastle-disease.md)等联检，快速锁定病因。
 
 ## 防控实操步骤
 

@@ -50,7 +50,7 @@ tags: [支原体, 慢性呼吸道病, 慢呼, 种鸽净化, 赛鸽]
 | 荧光定量 PCR | 检测支原体特异核酸 | 确诊感染、种鸽净化、定量载量 |
 | 血清学（ELISA/凝集） | 检测抗体 | 群体感染率调查、净化监测 |
 
-三狮生物的[赛鸽病原检测](https://sanshibio.com/virus-detection/)采用荧光定量 PCR，可对咽部/鼻腔植绒拭子样本快速检测鸽支原体核酸，并与[鹦鹉热衣原体](chlamydia-psittaci.md)、[新城疫病毒](newcastle-disease.md)等联检，一次锁定单一或混合感染。
+三狮生物的[赛鸽病原检测](https://sanshibio.net/virus-detection/)采用荧光定量 PCR，可对咽部/鼻腔植绒拭子样本快速检测鸽支原体核酸，并与[鹦鹉热衣原体](chlamydia-psittaci.md)、[新城疫病毒](newcastle-disease.md)等联检，一次锁定单一或混合感染。
 
 ## 种鸽净化与防控实操
 
