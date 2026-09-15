@@ -27,6 +27,65 @@ theme:
         icon: material/brightness-4
         name: 切换至浅色模式
 
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: false
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: zh
+          default: true
+          name: 中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Racing Pigeon Pathogen Encyclopedia
+          site_description: Sanshi Bio encyclopedia of the 12 most common racing pigeon pathogens — symptoms, transmission, prevention and real-time PCR testing.
+          site_author: Hebei Sanshi Biotechnology Co., Ltd.
+          copyright: © 2026 Hebei Sanshi Biotechnology Co., Ltd.
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: teal
+                toggle:
+                  icon: material/brightness-7
+                  name: Switch to dark mode
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: teal
+                toggle:
+                  icon: material/brightness-4
+                  name: Switch to light mode
+          nav:
+            - Home: en/index.md
+            - Pathogens:
+                - Newcastle Disease (NDV): en/newcastle-disease.md
+                - Avian Influenza (AIV): en/avian-influenza.md
+                - Pigeon Circovirus (PiCV): en/pigeon-circovirus.md
+                - Pigeon Herpesvirus (PHV): en/pigeon-herpesvirus.md
+                - Pigeon Adenovirus: en/pigeon-adenovirus.md
+                - Pigeon Pox: en/pigeon-pox.md
+                - Pigeon Megrivirus (PiMeV): en/pigeon-megrivirus.md
+                - Chlamydia psittaci: en/chlamydia-psittaci.md
+                - Salmonella: en/salmonella.md
+                - Mycoplasma: en/mycoplasma.md
+                - Trichomonas: en/trichomonas.md
+                - Candida: en/candida.md
+            - Testing & Immunity:
+                - Antibody Titre Testing: en/antibody-titer.md
+                - Vaccination & Immunity: en/vaccination-immunity.md
+                - Loft Biosecurity: en/biosecurity.md
+            - Special Topics:
+                - Mixed Infections: en/mixed-infection.md
+                - Diseases of Young Pigeons: en/squab-diseases.md
+                - Breeder Health: en/breeding-health.md
+                - Symptom Quick Reference: en/symptom-guide.md
+                - One-Loft Race Biosecurity: en/loft-epidemic.md
+
 nav:
   - 首页: index.md
   - 病原体百科:
