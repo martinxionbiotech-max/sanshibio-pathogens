@@ -1,297 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://pathogens.sanshibio.net/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/"/>
+         <loc>https://pathogens.sanshibio.net/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/antibody-titer/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/antibody-titer/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/antibody-titer/"/>
+         <loc>https://pathogens.sanshibio.net/antibody-titer/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/avian-influenza/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/avian-influenza/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/avian-influenza/"/>
+         <loc>https://pathogens.sanshibio.net/avian-influenza/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/biosecurity/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/biosecurity/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/biosecurity/"/>
+         <loc>https://pathogens.sanshibio.net/biosecurity/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/breeding-health/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/breeding-health/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/breeding-health/"/>
+         <loc>https://pathogens.sanshibio.net/breeding-health/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/candida/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/candida/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/candida/"/>
+         <loc>https://pathogens.sanshibio.net/candida/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/chlamydia-psittaci/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/chlamydia-psittaci/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/chlamydia-psittaci/"/>
+         <loc>https://pathogens.sanshibio.net/chlamydia-psittaci/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/loft-epidemic/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/loft-epidemic/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/loft-epidemic/"/>
+         <loc>https://pathogens.sanshibio.net/loft-epidemic/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/mixed-infection/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/mixed-infection/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/mixed-infection/"/>
+         <loc>https://pathogens.sanshibio.net/mixed-infection/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/mycoplasma/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/mycoplasma/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/mycoplasma/"/>
+         <loc>https://pathogens.sanshibio.net/mycoplasma/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/newcastle-disease/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/newcastle-disease/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/newcastle-disease/"/>
+         <loc>https://pathogens.sanshibio.net/newcastle-disease/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/pigeon-adenovirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-adenovirus/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-adenovirus/"/>
+         <loc>https://pathogens.sanshibio.net/pigeon-adenovirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/pigeon-circovirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-circovirus/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-circovirus/"/>
+         <loc>https://pathogens.sanshibio.net/pigeon-circovirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/pigeon-herpesvirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-herpesvirus/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-herpesvirus/"/>
+         <loc>https://pathogens.sanshibio.net/pigeon-herpesvirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/pigeon-megrivirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-megrivirus/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-megrivirus/"/>
+         <loc>https://pathogens.sanshibio.net/pigeon-megrivirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/pigeon-pox/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-pox/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-pox/"/>
+         <loc>https://pathogens.sanshibio.net/pigeon-pox/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/salmonella/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/salmonella/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/salmonella/"/>
+         <loc>https://pathogens.sanshibio.net/salmonella/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/squab-diseases/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/squab-diseases/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/squab-diseases/"/>
+         <loc>https://pathogens.sanshibio.net/squab-diseases/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/symptom-guide/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/symptom-guide/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/symptom-guide/"/>
+         <loc>https://pathogens.sanshibio.net/symptom-guide/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/trichomonas/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/trichomonas/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/trichomonas/"/>
+         <loc>https://pathogens.sanshibio.net/trichomonas/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/vaccination-immunity/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/vaccination-immunity/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/vaccination-immunity/"/>
+         <loc>https://pathogens.sanshibio.net/vaccination-immunity/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/"/>
+         <loc>https://pathogens.sanshibio.net/en/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/antibody-titer/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/antibody-titer/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/antibody-titer/"/>
+         <loc>https://pathogens.sanshibio.net/en/antibody-titer/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/avian-influenza/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/avian-influenza/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/avian-influenza/"/>
+         <loc>https://pathogens.sanshibio.net/en/avian-influenza/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/biosecurity/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/biosecurity/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/biosecurity/"/>
+         <loc>https://pathogens.sanshibio.net/en/biosecurity/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/breeding-health/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/breeding-health/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/breeding-health/"/>
+         <loc>https://pathogens.sanshibio.net/en/breeding-health/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/candida/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/candida/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/candida/"/>
+         <loc>https://pathogens.sanshibio.net/en/candida/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/chlamydia-psittaci/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/chlamydia-psittaci/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/chlamydia-psittaci/"/>
+         <loc>https://pathogens.sanshibio.net/en/chlamydia-psittaci/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/loft-epidemic/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/loft-epidemic/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/loft-epidemic/"/>
+         <loc>https://pathogens.sanshibio.net/en/loft-epidemic/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/mixed-infection/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/mixed-infection/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/mixed-infection/"/>
+         <loc>https://pathogens.sanshibio.net/en/mixed-infection/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/mycoplasma/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/mycoplasma/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/mycoplasma/"/>
+         <loc>https://pathogens.sanshibio.net/en/mycoplasma/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/newcastle-disease/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/newcastle-disease/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/newcastle-disease/"/>
+         <loc>https://pathogens.sanshibio.net/en/newcastle-disease/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/pigeon-adenovirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-adenovirus/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-adenovirus/"/>
+         <loc>https://pathogens.sanshibio.net/en/pigeon-adenovirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/pigeon-circovirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-circovirus/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-circovirus/"/>
+         <loc>https://pathogens.sanshibio.net/en/pigeon-circovirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/pigeon-herpesvirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-herpesvirus/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-herpesvirus/"/>
+         <loc>https://pathogens.sanshibio.net/en/pigeon-herpesvirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/pigeon-megrivirus/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-megrivirus/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-megrivirus/"/>
+         <loc>https://pathogens.sanshibio.net/en/pigeon-megrivirus/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/pigeon-pox/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/pigeon-pox/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/pigeon-pox/"/>
+         <loc>https://pathogens.sanshibio.net/en/pigeon-pox/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/salmonella/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/salmonella/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/salmonella/"/>
+         <loc>https://pathogens.sanshibio.net/en/salmonella/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/squab-diseases/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/squab-diseases/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/squab-diseases/"/>
+         <loc>https://pathogens.sanshibio.net/en/squab-diseases/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/symptom-guide/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/symptom-guide/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/symptom-guide/"/>
+         <loc>https://pathogens.sanshibio.net/en/symptom-guide/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/trichomonas/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/trichomonas/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/trichomonas/"/>
+         <loc>https://pathogens.sanshibio.net/en/trichomonas/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
     <url>
-        <loc>https://pathogens.sanshibio.net/en/vaccination-immunity/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pathogens.sanshibio.net/en/vaccination-immunity/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pathogens.sanshibio.net/vaccination-immunity/"/>
+         <loc>https://pathogens.sanshibio.net/en/vaccination-immunity/</loc>
+         <lastmod>2026-09-15</lastmod>
     </url>
 </urlset>
